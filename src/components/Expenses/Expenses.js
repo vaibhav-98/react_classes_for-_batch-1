@@ -1,10 +1,14 @@
+import React from "react";
 import './Expenses.css'
 import ExpenseItem from './ExpenseItem'
 
-function Expenses(props) {
+import Card from '../UI/Card'
+
+
+const Expenses = (props) =>{
 
     return (
-        <div className='expenses'>
+        <Card className='expenses'>
             
              <ExpenseItem 
               date={props.item[0].date}
@@ -26,8 +30,13 @@ function Expenses(props) {
               title={props.item[3].title}
               amount={props.item[3].amount}>
             </ExpenseItem> 
-        </div>
+        </Card>
     )
 }
+
+
+
+
+
 
 export default Expenses
